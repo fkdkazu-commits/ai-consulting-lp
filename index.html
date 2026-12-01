@@ -123,6 +123,11 @@ header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.95);backdro
 .hero::after{content:'';position:absolute;inset:0;background:rgba(9,26,44,.80)}
 @keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.08)}}
 .hero-in{position:relative;z-index:1;max-width:1040px;margin:0 auto;padding:118px 24px 104px}
+.hero-badge{display:flex;width:fit-content;max-width:100%;align-items:center;gap:16px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.3);border-radius:12px;padding:10px 24px 10px 10px;margin-bottom:28px;text-decoration:none;transition:background .2s ease,transform .2s ease}
+.hero-badge:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+.hero-badge img{width:60px;height:60px;flex-shrink:0}
+.hero-badge-t{display:block;font-size:11px;font-weight:700;letter-spacing:.1em;color:rgba(255,255,255,.62);margin-bottom:4px}
+.hero-badge-n{display:block;font-size:15.5px;font-weight:900;color:#fff;line-height:1.4}
 .hero .kicker{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.12em;padding:7px 16px;border:1px solid rgba(255,255,255,.34);border-radius:4px;margin-bottom:30px}
 .hero h1{font-size:clamp(30px,5.2vw,54px);font-weight:900;line-height:1.35;letter-spacing:-.02em;margin-bottom:26px}
 .hero h1 .u{border-bottom:4px solid var(--accent);padding-bottom:2px}
@@ -137,8 +142,9 @@ header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.95);backdro
 .hero-note{margin-top:34px;font-size:13px;color:rgba(255,255,255,.6)}
 /* ヒーロー要素の順次フェードイン */
 @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
-.hero .kicker,.hero h1,.hero-cred,.hero-in>p:not(.hero-note),.hero-btns,.hero-note{opacity:0;animation:rise .8s cubic-bezier(.2,.7,.2,1) forwards}
-.hero .kicker{animation-delay:.05s}
+.hero-badge,.hero .kicker,.hero h1,.hero-cred,.hero-in>p:not(.hero-note),.hero-btns,.hero-note{opacity:0;animation:rise .8s cubic-bezier(.2,.7,.2,1) forwards}
+.hero-badge{animation-delay:0s}
+.hero .kicker{animation-delay:.1s}
 .hero h1{animation-delay:.15s}
 .hero-cred{animation-delay:.25s}
 .hero-in>p:not(.hero-note){animation-delay:.35s}
@@ -146,7 +152,7 @@ header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.95);backdro
 .hero-note{animation-delay:.55s}
 @media(prefers-reduced-motion:reduce){
   .hero-bg{animation:none}
-  .hero .kicker,.hero h1,.hero-cred,.hero-in>p:not(.hero-note),.hero-btns,.hero-note{animation:none;opacity:1}
+  .hero-badge,.hero .kicker,.hero h1,.hero-cred,.hero-in>p:not(.hero-note),.hero-btns,.hero-note{animation:none;opacity:1}
 }
 
 /* スクロールで画面に入ったら下からふわっと表示（JSで.revealを付与） */
@@ -341,6 +347,13 @@ footer a{color:#7fb2f0;text-decoration:none}
 <section class="hero" id="top">
   <div class="hero-bg"></div>
   <div class="hero-in">
+    <a href="https://www.credly.com/badges/54bb952c-7059-4b39-9262-d74d3310ac5c/public_url" target="_blank" rel="noopener" class="hero-badge">
+      <img src="claude-certified-architect-badge.png" alt="Claude Certified Architect - Professional バッジ">
+      <span>
+        <span class="hero-badge-t">ANTHROPIC公式認定・最上位資格</span>
+        <span class="hero-badge-n">Claude Certified Architect – Professional 認定</span>
+      </span>
+    </a>
     <span class="kicker">AI × 業務改善 × 開発</span>
     <h1>AIで業務と開発を変える。<br><span class="u">技術と現場</span>、両方わかるAIコンサル。</h1>
     <div class="hero-cred">
@@ -808,7 +821,7 @@ footer a{color:#7fb2f0;text-decoration:none}
 <section class="sec tint" id="profile">
   <div class="wrap">
     <div class="label">PROFILE</div>
-    <h2>担当するのは私一人ですが、ご依頼内容に応じて各専門家と連携</h2>
+    <h2>担当するのは私一人ですが、ご依頼内容に応じて各専門家と連携します</h2>
     <div class="pf">
       <div class="pf-card">
         <img src="profile.png" alt="福田 和弘" class="zoomable">
@@ -818,7 +831,7 @@ footer a{color:#7fb2f0;text-decoration:none}
       <div>
         <div class="pf-item">
           <div class="pf-k">経歴</div>
-          <div class="pf-v">IT企業でエンジニア・PMとして20年以上、システム開発やプロジェクトマネジメント、DX事業の立ち上げに携わってきました。</div>
+          <div class="pf-v">IT企業でエンジニア・PMとして20年以上、製造業の企業様を中心にシステム開発やプロジェクトマネジメント、DX事業の立ち上げに携わってきました。</div>
         </div>
         <div class="pf-item">
           <div class="pf-k">現在</div>
