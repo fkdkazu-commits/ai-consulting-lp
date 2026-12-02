@@ -638,6 +638,24 @@ footer a{color:#7fb2f0;text-decoration:none}
 
     <div class="news-grid" id="newsGrid">
 
+      <a href="ai-agent-os.html" class="news-card">
+        <img class="news-thumb-img" src="news-agent-os.jpg" alt="企業専用のAI組織構築プラットフォーム AI Agent OS" loading="lazy" width="720" height="514">
+        <span class="news-card-date">2026.11.17</span>
+        <div class="news-card-title">企業専用のAI組織構築プラットフォーム「AI Agent OS」をリリースしました</div>
+      </a>
+
+      <a href="https://ai-dev-pro.lancers.jp/" target="_blank" rel="noopener" class="news-card">
+        <img class="news-thumb-img" src="news-lancers-ax.jpg" alt="ランサーズAXパートナー認定" loading="lazy" width="720" height="514">
+        <span class="news-card-date">2026.11.29</span>
+        <div class="news-card-title">ランサーズAXパートナーに認定されました（AI実装プロチームに参画）</div>
+      </a>
+
+      <a href="https://www.credly.com/badges/54bb952c-7059-4b39-9262-d74d3310ac5c/public_url" target="_blank" rel="noopener" class="news-card">
+        <img class="news-thumb-img" src="news-claude-architect.jpg" alt="Claude Certified Architect - Professional 認定" loading="lazy" width="720" height="514">
+        <span class="news-card-date">2026.12.1</span>
+        <div class="news-card-title">Anthropic公式認定の最上位資格「Claude Certified Architect – Professional」に認定されました</div>
+      </a>
+
       <a href="ai-devcontinuum.html" class="news-card">
         <img class="news-thumb-img" src="news-devcontinuum.png" alt="企業専用AI開発OS AI-DevContinuum" loading="lazy" width="720" height="514">
         <span class="news-card-date">2026.9.16</span>
@@ -674,13 +692,13 @@ footer a{color:#7fb2f0;text-decoration:none}
         <div class="news-card-title">クラウドCRM 初期構築（BtoB商社）の実績ページを公開しました</div>
       </a>
 
-      <a href="retainer.html" class="news-card">
+      <a href="retainer.html" class="news-card is-hidden">
         <img class="news-thumb-img" src="news-retainer.png" alt="Claude Code・Codex 業務委託支援" loading="lazy" width="720" height="514">
         <span class="news-card-date">2026.7.27</span>
         <div class="news-card-title">Claude Code・Codex 業務委託支援のサービス詳細ページを公開しました</div>
       </a>
 
-      <a href="https://fkdkazu-commits.github.io/ai-efficiency-article/youtube-note-generator.html" target="_blank" rel="noopener" class="news-card">
+      <a href="https://fkdkazu-commits.github.io/ai-efficiency-article/youtube-note-generator.html" target="_blank" rel="noopener" class="news-card is-hidden">
         <img class="news-thumb-img" src="news-youtube-note.png" alt="YouTube → note 記事自動生成" loading="lazy" width="720" height="514">
         <span class="news-card-date">2026.7.24</span>
         <div class="news-card-title">YouTube → note 記事自動生成ツールの実績ページを公開しました</div>
@@ -962,7 +980,7 @@ footer a{color:#7fb2f0;text-decoration:none}
       newsMore.setAttribute('aria-expanded', isOpen);
       newsMore.querySelector('.news-more-label').textContent = isOpen ? '閉じる' : 'すべて見る';
       document.querySelectorAll('#newsGrid .news-card').forEach((card, i) => {
-        if (i >= 6) card.classList.toggle('is-hidden', !isOpen);
+        if (i >= 9) card.classList.toggle('is-hidden', !isOpen);
       });
     });
   }
