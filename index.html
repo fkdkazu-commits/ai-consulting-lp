@@ -105,17 +105,32 @@ header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.95);backdro
 .logo .x{color:var(--accent);font-weight:700;margin:0 .16em}
 .logo em{font-style:normal;font-weight:500;font-size:11.5px;letter-spacing:.01em;color:var(--gray);margin-left:12px;padding-left:12px;border-left:1px solid var(--line)}
 @media(max-width:560px){.logo{gap:8px}.logo img{height:26px}.logo-t{font-size:15px}.logo em{display:none}}
-.nav{display:flex;gap:19px;align-items:center}
-.nav a{font-size:13.5px;font-weight:700;color:var(--gray);text-decoration:none}
+.logo em{display:none}
+.nav{display:flex;gap:17px;align-items:center}
+.nav a{font-size:13.5px;font-weight:700;color:var(--gray);text-decoration:none;white-space:nowrap}
+.nav .nav-aos{color:var(--accent);font-weight:900}
 .nav a:hover{color:var(--accent)}
 .nav .btn-hd{background:var(--ink);color:#fff;padding:9px 20px;border-radius:6px}
-@media(max-width:820px){
+@media(max-width:960px){
   .burger{display:flex}
   .nav{display:none;position:absolute;top:100%;right:0;left:0;flex-direction:column;align-items:stretch;gap:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 10px 24px rgba(11,33,56,.08);padding:6px 0 16px}
   .nav.open{display:flex}
   .nav a{padding:14px 24px;font-size:15px;color:var(--ink);border-bottom:1px solid var(--line)}
   .nav .btn-hd{margin:14px 24px 0;padding:13px 24px;text-align:center;border-bottom:0;color:#fff}
 }
+
+/* AI Agent OS：ファーストビュー上部の帯と、直下の特集枠 */
+.hero-new{display:flex;width:fit-content;max-width:100%;align-items:center;gap:12px;background:#fff;color:var(--ink);border-radius:4px;padding:9px 18px 9px 12px;margin-bottom:18px;font-size:14px;font-weight:700;text-decoration:none}
+.hero-new i{font-style:normal;background:var(--accent-2);color:#fff;font-size:11px;letter-spacing:.06em;padding:2px 9px;border-radius:3px;flex-shrink:0}
+.aos{background:#061426;color:#fff;border-top:3px solid var(--accent);padding:56px 0 60px}
+.aos-in{max-width:1040px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:1fr 1.2fr;gap:40px;align-items:center}
+.aos-tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.12em;border:1px solid rgba(255,255,255,.45);border-radius:3px;padding:3px 12px;margin-bottom:14px}
+.aos-name{font-size:15px;font-weight:900;color:#8fc0ff;margin-bottom:6px}
+.aos h2{color:#fff;margin:0 0 14px}
+.aos p{font-size:14.5px;color:rgba(255,255,255,.82);line-height:1.9;margin:0 0 24px}
+.aos img{width:100%;height:auto;border-radius:8px;display:block;border:1px solid rgba(255,255,255,.18)}
+.aos-btns{display:flex;gap:12px;flex-wrap:wrap}
+@media(max-width:820px){.aos{padding:40px 0 44px}.aos-in{grid-template-columns:1fr;gap:28px}}
 
 /* ヒーロー：写真＋単色オーバーレイ（グラデーションを使わない） */
 .hero{position:relative;overflow:hidden;background:#0b2138;color:#fff}
@@ -330,6 +345,7 @@ footer a{color:#7fb2f0;text-decoration:none}
       <a href="#top">トップ</a>
       <a href="about.html">会社概要</a>
       <a href="#services">サービス</a>
+      <a href="ai-agent-os.html" class="nav-aos">AI Agent OS</a>
       <a href="#products">プロダクト</a>
       <a href="#results">実績</a>
       <a href="blog/">ブログ</a>
@@ -347,6 +363,7 @@ footer a{color:#7fb2f0;text-decoration:none}
 <section class="hero" id="top">
   <div class="hero-bg"></div>
   <div class="hero-in">
+    <a href="ai-agent-os.html#concept-movie" class="hero-new"><i>NEW</i>自社開発プロダクト AI Agent OS｜3Dデモを見る →</a>
     <a href="https://www.credly.com/badges/54bb952c-7059-4b39-9262-d74d3310ac5c/public_url" target="_blank" rel="noopener" class="hero-badge">
       <img src="claude-certified-architect-badge.png" alt="Claude Certified Architect - Professional バッジ">
       <span>
@@ -372,6 +389,23 @@ footer a{color:#7fb2f0;text-decoration:none}
       <a href="#services" class="btn btn-line">支援メニューを見る</a>
     </div>
     <p class="hero-note">環境構築とレクチャーだけでも承ります（10,000円・納期1日）</p>
+  </div>
+</section>
+
+<!-- AI Agent OS 特集 -->
+<section class="aos" id="agent-os">
+  <div class="aos-in">
+    <div>
+      <span class="aos-tag">自社開発プロダクト</span>
+      <div class="aos-name">AI Agent OS</div>
+      <h2>AIの組織を、<br>自社につくる。</h2>
+      <p>複数のAIエージェントが役割を持ち、人の承認のもとで業務を進める、企業専用のAI組織構築プラットフォームです。</p>
+      <div class="aos-btns">
+        <a href="ai-agent-os.html#concept-movie" class="btn btn-main">3Dデモを見る</a>
+        <a href="ai-agent-os.html" class="btn btn-line">詳しく見る</a>
+      </div>
+    </div>
+    <a href="ai-agent-os.html"><img src="agent-os-feature.jpg" alt="AI Agent OS。AIエージェントがつながり、企業の業務を自律的に動かす企業専用のAI組織構築プラットフォーム" width="1280" height="720"></a>
   </div>
 </section>
 
@@ -457,6 +491,22 @@ footer a{color:#7fb2f0;text-decoration:none}
     <div class="ps">
       <div class="ps-head">
         <span class="ps-no">01</span>
+        <h3 class="ps-title">AI Agent OS</h3>
+        <a href="ai-agent-os.html" class="ps-link">AI Agent OSについて</a>
+      </div>
+      <div class="ps-grid">
+        <div>
+          <div class="ps-h">AIエージェントがつながり、<br>企業の業務を<br>自律的に動かす。</div>
+          <p class="ps-d">役割を持つAIエージェントを組織として接続し、実行・評価・改善のサイクルで育てる基盤です。承認・監査ログを備え、1社の中に製造業向け・人事向けなど複数のAI組織を併設することもできます。</p>
+          <a href="ai-agent-os.html" class="ps-cta">くわしく見る →</a>
+        </div>
+        <img class="ps-img zoomable" src="ai-agent-os-release-banner.png" alt="AI Agent OS。AIエージェントがつながり、企業の業務を自律的に動かす企業専用のAI組織構築プラットフォーム。設計・モデル管理・外部連携・評価・ガバナンス・ライフサイクル管理・運用支援の7つの領域で構成" loading="lazy">
+      </div>
+    </div>
+
+    <div class="ps">
+      <div class="ps-head">
+        <span class="ps-no">02</span>
         <h3 class="ps-title">AI Work Observer</h3>
         <a href="ai-work-observer.html" class="ps-link">AI Work Observerについて</a>
       </div>
@@ -475,7 +525,7 @@ footer a{color:#7fb2f0;text-decoration:none}
 
     <div class="ps">
       <div class="ps-head">
-        <span class="ps-no">02</span>
+        <span class="ps-no">03</span>
         <h3 class="ps-title">AI-DevContinuum</h3>
         <a href="ai-devcontinuum.html" class="ps-link">AI-DevContinuumについて</a>
       </div>
@@ -491,7 +541,7 @@ footer a{color:#7fb2f0;text-decoration:none}
 
     <div class="ps">
       <div class="ps-head">
-        <span class="ps-no">03</span>
+        <span class="ps-no">04</span>
         <h3 class="ps-title">AI工場OS</h3>
         <a href="ai-factory.html" class="ps-link">AI工場OSについて</a>
       </div>
@@ -502,22 +552,6 @@ footer a{color:#7fb2f0;text-decoration:none}
           <a href="ai-factory.html" class="ps-cta">くわしく見る →</a>
         </div>
         <img class="ps-img zoomable" src="ai-factory-release-banner.png" alt="AI工場OS。一人で回しているのに、チームのように動く。作る・発信する・分析・改善を1つの基盤で回し、品質とセキュリティも評価する運用基盤" loading="lazy">
-      </div>
-    </div>
-
-    <div class="ps">
-      <div class="ps-head">
-        <span class="ps-no">04</span>
-        <h3 class="ps-title">AI Agent OS</h3>
-        <a href="ai-agent-os.html" class="ps-link">AI Agent OSについて</a>
-      </div>
-      <div class="ps-grid">
-        <div>
-          <div class="ps-h">AIエージェントがつながり、<br>企業の業務を<br>自律的に動かす。</div>
-          <p class="ps-d">役割を持つAIエージェントを組織として接続し、実行・評価・改善のサイクルで育てる基盤です。承認・監査ログを備え、1社の中に製造業向け・人事向けなど複数のAI組織を併設することもできます。</p>
-          <a href="ai-agent-os.html" class="ps-cta">くわしく見る →</a>
-        </div>
-        <img class="ps-img zoomable" src="ai-agent-os-release-banner.png" alt="AI Agent OS。AIエージェントがつながり、企業の業務を自律的に動かす企業専用のAI組織構築プラットフォーム。設計・モデル管理・外部連携・評価・ガバナンス・ライフサイクル管理・運用支援の7つの領域で構成" loading="lazy">
       </div>
     </div>
   </div>
